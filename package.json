@@ -1,0 +1,12 @@
+{
+  "name": "agenda_de_contato",
+  "version": "1.0.0",
+  "description": "prova de tecnologias",
+  "main": "main.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node main.mjs"
+  },
+  "author": "Hugo Leonardo",
+  "license": "ISC"
+}
